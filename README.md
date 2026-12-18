@@ -5,6 +5,7 @@
 This project explores Tehran's housing market using Python,
 exploratory data analysis (EDA), statistical methods,
 and data visualization.
+This project was originally developed in 2023 as the final project for my university programming course. In 2026, I revisited and refined it with the assistance of Julius AI to improve the analytical workflow, statistical methodology, code organization, and documentation before publishing it on GitHub as part of my data analysis portfolio.
 
 The main objective is to investigate housing price distributions
 and the relationship between property characteristics and prices.
