@@ -1,4 +1,4 @@
-# Tehran Housing Market Analysis Project
+# Tehran Housing Market Analysis
 
 ## Project Overview
 
