@@ -71,3 +71,11 @@ This project was originally developed three months ago
 as the final project for my university programming course
 and is now being published on GitHub as part of my
 data analysis portfolio.
+
+## Price Distribution
+
+![Price Distribution](figures/02_price_distribution.png)
+
+## Size and Price Relationship
+
+![Size and Price](figures/03_size_price.png)
