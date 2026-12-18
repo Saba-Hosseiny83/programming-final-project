@@ -46,6 +46,26 @@ including:
 - Linear regression
 - Quadratic regression
 
+
+## Analysis and Visualizations
+
+### Housing Price Distribution
+
+![Price Distribution](figures/02_price_distribution.png)
+
+### Relationship Between Area and Price
+
+![Size and Price](figures/03_size_price.png)
+
+### Housing Prices by Location
+
+![Location Medians](figures/04_location_medians.png)
+
+### Correlation Analysis
+
+![Correlations](figures/06_correlations.png)
+
+
 ## Key Findings
 
 - Housing prices exhibit a right-skewed distribution.
